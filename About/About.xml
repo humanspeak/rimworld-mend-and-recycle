@@ -1,0 +1,30 @@
+<ModMetaData>
+  <packageId>humanspeak.mendandrecycleexpanded</packageId>
+  <name>Mend and Recycle Expanded</name>
+  <author>humanspeak (1.7), NotFood</author>
+  <url>https://github.com/humanspeak/rimworld-mend-and-recycle</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>humanspeak.glittertechexpanded</li>
+    <li>humanspeak.flakfabricsexpanded</li>
+  </loadAfter>
+  <description>Repair damaged clothing and weapons or reclaim materials from apparel. The repair filters recognize modded equipment, including Glitter Tech Expanded armor. Requires Harmony.
+
+Based on MendAndRecycle by Wastelander and NotFood, with contributions by Skyarkhangel, topp2000, KiameV and Syrchalis.
+Based on https://steamcommunity.com/sharedfiles/filedetails/?id=735241897
+
+Enable only one version of this mod.</description>
+  <incompatibleWith>
+    <li>notfood.mendandrecycle</li>
+  </incompatibleWith>
+</ModMetaData>
